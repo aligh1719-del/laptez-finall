@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: laptez-api
+    env: docker
+    dockerfilePath: ./apps/api/Dockerfile
+    envVars:
+      - key: API_PORT
+        value: 4000
+  - type: web
+    name: laptez-web
+    env: docker
+    dockerfilePath: ./apps/web/Dockerfile
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        value: https://REPLACE_WITH_API_URL

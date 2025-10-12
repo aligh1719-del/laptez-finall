@@ -1,0 +1,7 @@
+{
+  "name": "laptez-final",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ]
+}
